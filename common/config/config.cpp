@@ -96,6 +96,28 @@ void set_default_title_volume(float value) {
     ini_putf("config", "global_volume", value, CONFIG_PATH);
 }
 
+auto get_home_applet_music() -> bool {
+    return ini_getbool("config", "home_applet_music", true, CONFIG_PATH);
+}
+
+void set_home_applet_music(bool value) {
+    create_config_dir();
+    ini_putl("config", "home_applet_music", value, CONFIG_PATH);
+}
+
+auto get_fade_on_sleep() -> bool {
+    return ini_getbool("config", "fade_on_sleep", true, CONFIG_PATH);
+}
+
+auto get_focus_log() -> bool {
+    return ini_getbool("config", "focus_log", false, CONFIG_PATH);
+}
+
+void set_focus_log(bool value) {
+    create_config_dir();
+    ini_putl("config", "focus_log", value, CONFIG_PATH);
+}
+
 auto get_load_path(char* out, int max_len) -> int {
     return ini_gets("config", "load_path", "", out, max_len, CONFIG_PATH);
 }
