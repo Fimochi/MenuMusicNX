@@ -1,6 +1,7 @@
 # MenuMusicNX
 
 HOME Menu background music for the Nintendo Switch.
+NOW more stable than ever.
 
 <p align="center">
   <a href="https://github.com/Fimochi/MenuMusicNX/releases">
